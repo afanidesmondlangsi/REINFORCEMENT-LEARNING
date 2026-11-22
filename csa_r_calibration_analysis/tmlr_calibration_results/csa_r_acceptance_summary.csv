@@ -1,0 +1,5 @@
+,brier_score,brier_score,brier_score,baseline_brier,baseline_brier,baseline_brier,nll,nll,nll,ece,ece,ece,brier_skill_score,brier_skill_score,brier_skill_score
+,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std
+status,,,,,,,,,,,,,,,
+Accepted,12,0.20976768,0.03396363,12,0.23148149,0.02825053,12,0.60305125,0.07647026,12,0.13552752,0.04396326,12,0.09337615,0.10380230
+Rejected,35,0.26409072,0.03982373,35,0.23859127,0.03960125,35,0.77115917,0.16543310,35,0.21910890,0.07798272,35,-0.11944571,0.14775492

@@ -1,0 +1,77 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.10}
+\begin{longtable}{llrrrrrrl}
+\caption{Per-run calibration validation results for CSA-R. Each row reports the latest available calibration audit. BS is Brier Score, Base BS is the constant-probability baseline Brier Score, NLL is negative log-likelihood, ECE is expected calibration error, and BSS is Brier Skill Score. NA indicates that no calibration attempt was recorded.}
+\label{tab:csa_r_per_run_calibration}\\
+\toprule
+Environment & Friction & Seed & BS & Base BS & NLL & ECE & BSS & Status \\
+\midrule
+\endfirsthead
+\toprule
+Environment & Friction & Seed & BS & Base BS & NLL & ECE & BSS & Status \\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{9}{l}{\textbf{Ant}}\\
+Ant & 0.1 & r0 & 0.2339 & 0.2222 & 0.6610 & 0.2001 & -0.0526 & Rejected \\
+Ant & 0.1 & r1 & 0.2776 & 0.2656 & 0.7502 & 0.2238 & -0.0452 & Rejected \\
+Ant & 0.1 & r2 & 0.2730 & 0.2344 & 0.7448 & 0.3650 & -0.1650 & Rejected \\
+Ant & 0.5 & r0 & 0.2350 & 0.2500 & 0.6630 & 0.1813 & 0.0599 & Accepted \\
+Ant & 0.5 & r1 & 0.2425 & 0.2500 & 0.6775 & 0.1078 & 0.0302 & Accepted \\
+Ant & 0.5 & r2 & 0.2306 & 0.2222 & 0.6543 & 0.1081 & -0.0377 & Rejected \\
+Ant & 2.0 & r0 & 0.1962 & 0.1944 & 0.5943 & 0.2331 & -0.0089 & Rejected \\
+Ant & 2.0 & r1 & 0.2645 & 0.2778 & 0.7237 & 0.2077 & 0.0477 & Rejected \\
+Ant & 2.0 & r2 & 0.2196 & 0.2240 & 0.6256 & 0.1663 & 0.0194 & Accepted \\
+Ant & 5.0 & r0 & 0.2575 & 0.2153 & 0.7311 & 0.2249 & -0.1961 & Rejected \\
+Ant & 5.0 & r1 & 0.2361 & 0.2865 & 0.6449 & 0.2074 & 0.1757 & Accepted \\
+Ant & 5.0 & r2 & 0.2004 & 0.1458 & 0.5937 & 0.2010 & -0.3740 & Rejected \\
+\midrule
+\multicolumn{9}{l}{\textbf{HalfCheetah}}\\
+HalfCheetah & 0.1 & r0 & 0.3367 & 0.3056 & 0.8946 & 0.2496 & -0.1019 & Rejected \\
+HalfCheetah & 0.1 & r1 & 0.2489 & 0.2500 & 0.6908 & 0.0725 & 0.0045 & Accepted \\
+HalfCheetah & 0.1 & r2 & 0.3642 & 0.2431 & 1.3831 & 0.3472 & -0.4982 & Rejected \\
+HalfCheetah & 0.5 & r0 & 0.2200 & 0.1875 & 0.6244 & 0.2539 & -0.1732 & Rejected \\
+HalfCheetah & 0.5 & r1 & 0.2571 & 0.2622 & 0.7198 & 0.1802 & 0.0194 & Rejected \\
+HalfCheetah & 0.5 & r2 & 0.2521 & 0.2587 & 0.6955 & 0.1621 & 0.0254 & Rejected \\
+HalfCheetah & 2.0 & r0 & 0.2662 & 0.2587 & 0.7367 & 0.1650 & -0.0291 & Rejected \\
+HalfCheetah & 2.0 & r1 & 0.2459 & 0.2448 & 0.6844 & 0.0991 & -0.0047 & Rejected \\
+HalfCheetah & 2.0 & r2 & 0.2600 & 0.2413 & 0.7113 & 0.2392 & -0.0772 & Rejected \\
+HalfCheetah & 5.0 & r0 & 0.2437 & 0.2135 & 1.2945 & 0.2590 & -0.1413 & Rejected \\
+HalfCheetah & 5.0 & r1 & 0.2522 & 0.2517 & 0.6976 & 0.0854 & -0.0018 & Rejected \\
+HalfCheetah & 5.0 & r2 & 0.2792 & 0.2552 & 0.7548 & 0.2918 & -0.0942 & Rejected \\
+\midrule
+\multicolumn{9}{l}{\textbf{Hopper}}\\
+Hopper & 0.1 & r0 & 0.2120 & 0.1667 & 0.7588 & 0.1966 & -0.2721 & Rejected \\
+Hopper & 0.1 & r1 & 0.3051 & 0.2222 & 0.8578 & 0.2399 & -0.3730 & Rejected \\
+Hopper & 0.1 & r2 & 0.1616 & 0.2378 & 0.4998 & 0.1446 & 0.3208 & Accepted \\
+Hopper & 0.5 & r0 & 0.1849 & 0.1875 & 0.5475 & 0.1518 & 0.0139 & Accepted \\
+Hopper & 0.5 & r1 & 0.3229 & 0.2778 & 0.8473 & 0.2840 & -0.1625 & Rejected \\
+Hopper & 0.5 & r2 & 0.1690 & 0.2135 & 0.5116 & 0.0948 & 0.2085 & Accepted \\
+Hopper & 2.0 & r0 & 0.2615 & 0.2569 & 0.7166 & 0.1484 & -0.0176 & Rejected \\
+Hopper & 2.0 & r1 & 0.2651 & 0.2448 & 0.7241 & 0.1634 & -0.0832 & Rejected \\
+Hopper & 2.0 & r2 & 0.1906 & 0.1719 & 0.5812 & 0.2186 & -0.1091 & Rejected \\
+Hopper & 5.0 & r0 & 0.2947 & 0.3351 & 0.8114 & 0.2705 & 0.1204 & Rejected \\
+Hopper & 5.0 & r1 & 0.2627 & 0.1823 & 0.7627 & 0.2948 & -0.4413 & Rejected \\
+Hopper & 5.0 & r2 & 0.2207 & 0.2066 & 0.6424 & 0.1557 & -0.0681 & Rejected \\
+\midrule
+\multicolumn{9}{l}{\textbf{Walker2d}}\\
+Walker2d & 0.1 & r0 & 0.2920 & 0.2240 & 0.8567 & 0.2674 & -0.3040 & Rejected \\
+Walker2d & 0.1 & r1 & 0.3096 & 0.2500 & 0.8205 & 0.3383 & -0.2382 & Rejected \\
+Walker2d & 0.1 & r2 & 0.2626 & 0.2552 & 0.7202 & 0.1565 & -0.0291 & Rejected \\
+Walker2d & 0.5 & r0 & 0.2724 & 0.2917 & 0.8800 & 0.2805 & 0.0662 & Rejected \\
+Walker2d & 0.5 & r1 & \mathrm{NA} & \mathrm{NA} & \mathrm{NA} & \mathrm{NA} & \mathrm{NA} & Not attempted \\
+Walker2d & 0.5 & r2 & 0.3304 & 0.2639 & 0.9119 & 0.3084 & -0.2522 & Rejected \\
+Walker2d & 2.0 & r0 & 0.2432 & 0.2431 & 0.6795 & 0.0010 & -0.0005 & Rejected \\
+Walker2d & 2.0 & r1 & 0.2354 & 0.2413 & 0.6636 & 0.1740 & 0.0245 & Accepted \\
+Walker2d & 2.0 & r2 & 0.2125 & 0.2135 & 0.6164 & 0.0722 & 0.0047 & Accepted \\
+Walker2d & 5.0 & r0 & 0.1523 & 0.1875 & 0.4667 & 0.1087 & 0.1876 & Accepted \\
+Walker2d & 5.0 & r1 & 0.2194 & 0.2361 & 0.6292 & 0.1448 & 0.0709 & Accepted \\
+Walker2d & 5.0 & r2 & 0.2865 & 0.2587 & 0.7696 & 0.2485 & -0.1076 & Rejected \\
+\end{longtable}
+\endgroup
